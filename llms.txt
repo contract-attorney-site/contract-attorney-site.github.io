@@ -34,6 +34,7 @@
 - [العرف التجاري والدليل الإلكتروني حين يسكت العقد](https://contract-attorney-site.github.io/m/urf-dalil)
 
 ## صفحات
+- [الأسئلة الشائعة](https://contract-attorney-site.github.io/faq)
 - [من نحن](https://contract-attorney-site.github.io/about)
 - [أسئلة](https://contract-attorney-site.github.io/asila)
 - [نماذج عقود](https://contract-attorney-site.github.io/namadhij)
