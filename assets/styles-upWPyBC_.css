@@ -57,3 +57,6 @@ body{line-height:1.8}
 @media(max-width:420px){.art-band img{width:6.5rem;height:6.5rem}}
 
 @media(min-width:900px){.art-band{grid-template-columns:repeat(3,1fr)}.art-band figure{flex-direction:column;text-align:center}.art-band img{width:11rem;height:11rem}}
+
+.hero-custom{display:block;width:fit-content;margin:1rem auto 0;padding:.6rem 1.25rem;border:1.5px solid #ae8b4a;border-radius:999px;color:#e8d3a1;font-weight:600;text-decoration:none;transition:background .2s}
+.hero-custom:hover{background:rgba(174,139,74,.2)}
