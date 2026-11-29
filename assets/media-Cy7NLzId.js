@@ -1,0 +1,1 @@
+var e=`/media/mark.jpg`,t={siyagha:e,tafahum:e,murajaa:e,khitabat:e};function n(n){return t[n]??e}function r(t){return e}export{n,r as t};

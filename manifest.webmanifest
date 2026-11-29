@@ -1,0 +1,19 @@
+{
+ "name": "محام عقود",
+ "short_name": "محام عقود",
+ "id": "/",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#0f2a4a",
+ "theme_color": "#0f2a4a",
+ "lang": "ar",
+ "dir": "rtl",
+ "icons": [
+  {
+   "src": "/icon-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}

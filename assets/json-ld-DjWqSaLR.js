@@ -1,0 +1,1 @@
+import{b as e}from"./sections-D1b3u-we.js";var t=e();function n({data:e}){return(0,t.jsx)(`script`,{type:`application/ld+json`,dangerouslySetInnerHTML:{__html:JSON.stringify(e)}})}export{n as t};
