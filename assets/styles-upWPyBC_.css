@@ -46,7 +46,3 @@ body{line-height:1.8}
  .min-h-screen{padding-bottom:6.5rem}
  section.bg-primary h1{font-size:3.5rem}
 }
-
-/* brand logo B */
-header.sticky a>span.grid.size-11{background:#0a234c url(/logo-512.png) center/cover no-repeat;box-shadow:0 0 0 2px #ae8b4a}
-header.sticky a>span.grid.size-11>svg{display:none}
