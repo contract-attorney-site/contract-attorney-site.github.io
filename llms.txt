@@ -1,49 +1,28 @@
-# محام عقود (عبدالعزيز محمد)
+# محامي عقود | Contract Attorney
 
-> صياغة العقود ومراجعتها للشركات والأفراد في السعودية ومصر. العمل عن بعد، وتُسلَّم نسخة وورد قابلة للتحرير ونسخة PDF. لا يُدفع عند الطلب، والدفع عند اكتمال الصياغة. الطلب عبر واتساب.
+> عبدالعزيز محمد، محامٍ متخصص في صياغة العقود والاتفاقيات ومراجعتها، بخبرة تزيد عن 20 عامًا، وماجستير في القانون. يعمل عن بُعد من مصر ويخدم عملاء في أكثر من دولة، ويصيغ وفق الأنظمة السعودية أو القانون المصري بحسب حالة العميل.
 
 ## الخدمات
-- [صياغة العقود](https://contract-attorney-site.github.io/c/siyagha)
-- [مراجعة العقود](https://contract-attorney-site.github.io/c/murajaa)
-- [صياغة مذكرات التفاهم](https://contract-attorney-site.github.io/c/tafahum)
-- [صياغة عقود التسويق](https://contract-attorney-site.github.io/c/taswiq)
-- [صياغة عقود إدارة حسابات التواصل الاجتماعي](https://contract-attorney-site.github.io/c/hisabat)
-- [صياغة عقود الإدارة والتشغيل](https://contract-attorney-site.github.io/c/tashghil)
-- [صياغة الخطابات والردود القانونية](https://contract-attorney-site.github.io/c/khitabat)
 
-## مقالات
-- [صياغة عقد عمل وفق نظام العمل السعودي](https://contract-attorney-site.github.io/m/aqd-amal)
-- [مراجعة عقد الشراكة واتفاقية الشركاء قبل النزاع](https://contract-attorney-site.github.io/m/aqd-sharaka)
-- [صياغة عقد تسويق يحمي الشركة والمسوّق في السعودية](https://contract-attorney-site.github.io/m/aqd-taswiq)
-- [ثلاثة أشياء إن سقط أحدها ضعف العقد كله](https://contract-attorney-site.github.io/m/arkaan-aqd)
-- [عقد برمجة المواقع والتطبيقات: النطاق والتسليم والملكية](https://contract-attorney-site.github.io/m/barmaja)
-- [صياغة عقد إدارة وتشغيل منشأة في السعودية](https://contract-attorney-site.github.io/m/idara-tashghil)
-- [عقد إدارة حسابات التواصل الاجتماعي والمحتوى](https://contract-attorney-site.github.io/m/idarat-hisabat)
-- [صياغة عقد إيجار سكني وتجاري في السعودية](https://contract-attorney-site.github.io/m/ijar)
-- [صياغة مذكرة تفاهم قبل العقد النهائي في السعودية](https://contract-attorney-site.github.io/m/mudhakkirat-tafahum)
-- [صياغة المخالصة والإقرار والخطاب الرسمي](https://contract-attorney-site.github.io/m/mukhalasa)
-- [عقد المقاولات: نطاق الأعمال والدفعات والاستلام](https://contract-attorney-site.github.io/m/muqawalat)
-- [مراجعة العقد قبل التوقيع: قائمة الفحص التي يغفلها كثيرون](https://contract-attorney-site.github.io/m/murajaa-qabl-tawqee)
-- [العقد بالعربي والإنجليزي: حين تتعارض النسختان](https://contract-attorney-site.github.io/m/nuskhataan-lugha)
-- [القوة القاهرة والإنهاء وفض النزاع: ثلاثة بنود تُراجع معاً](https://contract-attorney-site.github.io/m/quwa-inhaa)
-- [الشرط الجزائي والغرامة التأخيرية: متى يُراجع قبل التوقيع](https://contract-attorney-site.github.io/m/shart-jazai)
-- [كتابة وصياغة العقود وفق أنظمة المملكة العربية السعودية](https://contract-attorney-site.github.io/m/siaghat-uqud)
-- [السرية وعدم الإفصاح وعدم المنافسة في العقود السعودية](https://contract-attorney-site.github.io/m/sirriya-munafasa)
-- [عقد التوريد وعقد الخدمات: النطاق والتسليم والمقابل](https://contract-attorney-site.github.io/m/tawreed-khadamat)
-- [عقود التجارة الإلكترونية والاتفاقيات الرقمية في السعودية](https://contract-attorney-site.github.io/m/tijara-iliktroniya)
-- [العرف التجاري والدليل الإلكتروني حين يسكت العقد](https://contract-attorney-site.github.io/m/urf-dalil)
+- [نماذج العقود الجاهزة (عربي)](https://contract-attorney-site.github.io/contract-templates-ar/): نماذج عقود وخطابات قابلة للتعديل بملفي Word وPDF، بمعاينة كاملة قبل الشراء. الأسعار الثابتة: 2.00 دولار للعقود و1.00 دولار للنماذج والخطابات، عبر Payhip.
+- [Ready-made contract templates (English)](https://contract-attorney-site.github.io/contract-templates-en/): Editable contract templates in Word and PDF with full preview. Fixed prices: $2.00 contracts, $1.00 forms and letters, via Payhip.
+- [الصياغة المخصصة](https://www.contract-attorney.net/): عقد يُكتب لوقائع حالتك تحديدًا مقابل 25 دولارًا، والدفع بعد استلام العمل وقبوله، بالتواصل عبر واتساب.
+- [أداة فحص العقود](https://www.contract-attorney.net/): فحص مجاني لبنود العقد واكتشاف الثغرات قبل التوقيع.
 
-## صفحات
-- [الأسئلة الشائعة](https://contract-attorney-site.github.io/faq)
-- [من نحن](https://contract-attorney-site.github.io/about)
-- [أسئلة](https://contract-attorney-site.github.io/asila)
-- [نماذج عقود](https://contract-attorney-site.github.io/namadhij)
-- [صياغة عقود أونلاين](https://contract-attorney-site.github.io/onlayn)
+## المحتوى القانوني
 
-- [جديد الموقع](https://contract-attorney-site.github.io/jadid)
+- [المدونة القانونية](https://contract-attorney-site.github.io/blog/): مقالات عربية عن العقود والاتفاقيات.
+- [المكتبة القانونية](https://contract-attorney-site.github.io/legal-library/): مراجع ومواد قانونية.
+- [أسئلة وأجوبة قانونية](https://contract-attorney-site.github.io/legal-qa/): إجابات على أسئلة العقود الشائعة.
+- [دليل الأدلة](https://contract-attorney-site.github.io/guides-hub/): أدلة عملية منظمة.
 
-## التواصل
-- واتساب: متاح عبر زر واتساب في الموقع
+## المواقع الرسمية
 
-## English
-- [Contract drafting and review in English](https://contract-attorney-site.github.io/en/)
+- الموقع الرئيسي: https://www.contract-attorney.net/
+- موقع GitHub: https://contract-attorney-site.github.io/
+- منصة X الرسمية للمتجر: https://x.com/1contractstore
+
+## ملاحظات
+
+- النماذج إرشادية وليست استشارة قانونية؛ تُعدَّل بحسب وقائع الحالة والنظام المطبق.
+- التواصل للخدمات يتم عبر واتساب من صفحات الموقع.
