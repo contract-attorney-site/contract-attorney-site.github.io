@@ -42,3 +42,6 @@
 
 ## التواصل
 - واتساب: متاح عبر زر واتساب في الموقع
+
+## English
+- [Contract drafting and review in English](https://contract-attorney-site.github.io/en/)
