@@ -1,0 +1,13 @@
+name: link-check
+on:
+  schedule: [{cron: "17 4 * * 1"}]
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit the live site (sitemap pages, links, titles, alt, JSON-LD)
+        run: |
+          python3 tools/audit.py | tee out.txt
+          ! grep -qE "^(PROB|BROKEN)" out.txt
