@@ -3,7 +3,7 @@ const $=s=>document.querySelector(s);let D,f="all";
 fetch("data.json?"+Date.now()).then(r=>r.json()).then(d=>{D=d;$("#upd").textContent="آخر تحديث: "+d.updated;kpis();agents();filters();tasks();links()});
 function kpis(){const t=D.tasks,c=s=>t.filter(x=>x.status==s).length,p=D.income.payhip,g=D.traffic.goatcounter;
 const open=c("open")+c("active")+c("paused");
-const k=[["مهام مفتوحة وجارية",open],["مهام منجزة",c("done")],["مبيعات Payhip",p.sales],["منتجات Payhip",p.products],["الدخل (دولار)","$"+p.revenue_usd],["زيارات المواقع","<a href='"+g.url+"'>"+g.total+"</a>"]];
+const k=[["مهام مفتوحة وجارية",open],["مهام منجزة",c("done")],["مبيعات Payhip",p.sales],["منتجات Payhip",p.products],["الدخل (دولار)","$"+p.revenue_usd],["زيارات المواقع (الإجمالي)","<a href='"+g.url+"'>"+g.total+"</a>"],["مشاهدات اليوم",g.today_views??"-"],["زوار اليوم",g.today_visitors??"-"]];
 $("#kpis").innerHTML=k.map(x=>`<div class="card"><b>${x[1]}</b><small>${x[0]}</small></div>`).join("")}
 function agents(){$("#agents").innerHTML=D.agents.map(a=>`<li><span class="t">${a.name}</span>${a.task?`<span class="n">${a.task}</span>`:""}<span class="badge ${a.status}">${L[a.status]||a.status}</span></li>`).join("")}
 function filters(){$("#filters").innerHTML=[["all","الكل"],...Object.entries(L)].map(([k,v])=>`<button data-k="${k}" class="${k==f?"on":""}">${v}</button>`).join("");
