@@ -1,0 +1,648 @@
+{
+ "updated": "2026-12-03",
+ "tasks": [
+  {
+   "n": 1,
+   "title": "إدارة حساب X",
+   "status": "active"
+  },
+  {
+   "n": 2,
+   "title": "سيو contract-attorney.net في جوجل",
+   "status": "active"
+  },
+  {
+   "n": 3,
+   "title": "إعادة بناء موقع جروك",
+   "status": "done"
+  },
+  {
+   "n": 4,
+   "title": "مدونة جديدة",
+   "status": "done"
+  },
+  {
+   "n": 5,
+   "title": "إعادة تصميم Blogger",
+   "status": "done"
+  },
+  {
+   "n": 6,
+   "title": "contract-attorney.net: ظهور في إجابات الذكاء الاصطناعي والمحتوى والأسعار",
+   "status": "open"
+  },
+  {
+   "n": 7,
+   "title": "سيو الموقع الجديد على GitHub",
+   "status": "active"
+  },
+  {
+   "n": 8,
+   "title": "شبكة مدونات متعددة",
+   "status": "open"
+  },
+  {
+   "n": 9,
+   "title": "خدمات نافذلي",
+   "status": "active"
+  },
+  {
+   "n": 10,
+   "title": "إنستغرام",
+   "status": "open"
+  },
+  {
+   "n": 11,
+   "title": "صفحة LinkedIn",
+   "status": "open"
+  },
+  {
+   "n": 12,
+   "title": "السيرة الذاتية والتقديم على وظائف",
+   "status": "open"
+  },
+  {
+   "n": 13,
+   "title": "تنبيهات مستقل وخمسات",
+   "status": "active"
+  },
+  {
+   "n": 14,
+   "title": "سناب شات وبنترست وتليجرام",
+   "status": "open"
+  },
+  {
+   "n": 15,
+   "title": "البحث عن عملاء",
+   "status": "active"
+  },
+  {
+   "n": 16,
+   "title": "دراسة المنافسين",
+   "status": "open"
+  },
+  {
+   "n": 17,
+   "title": "شبكة النشر المتبادل الموحدة",
+   "status": "open"
+  },
+  {
+   "n": 18,
+   "title": "متجر نماذج العقود",
+   "status": "active"
+  },
+  {
+   "n": 19,
+   "title": "قنوات نمو إضافية",
+   "status": "open"
+  },
+  {
+   "n": 20,
+   "title": "حسابات Upwork وFiverr",
+   "status": "open"
+  },
+  {
+   "n": 21,
+   "title": "صفحة «اطلب عقدك»",
+   "status": "done"
+  },
+  {
+   "n": 22,
+   "title": "نشرة Substack أسبوعية",
+   "status": "open"
+  },
+  {
+   "n": 23,
+   "title": "إجابات قانونية عامة على Quora",
+   "status": "open"
+  },
+  {
+   "n": 24,
+   "title": "صفحة هبوط لصياغة العقود",
+   "status": "done"
+  },
+  {
+   "n": 25,
+   "title": "الشروط وسياسة الخصوصية",
+   "status": "done"
+  },
+  {
+   "n": 26,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 27,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 28,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 29,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 30,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 31,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 32,
+   "title": "برنامج Cursor للمبدعين",
+   "status": "cancelled"
+  },
+  {
+   "n": 33,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 34,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 35,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 36,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 37,
+   "title": "«بند في الأسبوع» على يوتيوب",
+   "status": "open"
+  },
+  {
+   "n": 38,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 39,
+   "title": "فيديوهات طبخ",
+   "status": "open"
+  },
+  {
+   "n": 40,
+   "title": "وكيل المراجعة القانونية",
+   "status": "active"
+  },
+  {
+   "n": 41,
+   "title": "وكيل المراجعة اللغوية",
+   "status": "active"
+  },
+  {
+   "n": 42,
+   "title": "وكيل البحث عن النماذج",
+   "status": "active"
+  },
+  {
+   "n": 43,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 44,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 45,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 46,
+   "title": "متجر جديد وتسويق المتجر",
+   "status": "active"
+  },
+  {
+   "n": 47,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 48,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 49,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 50,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 51,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 52,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 53,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 54,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 55,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 56,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 57,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 58,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 59,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 60,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 61,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 62,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 63,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 64,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 65,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 66,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 67,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 68,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 69,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 70,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 71,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 72,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 73,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 74,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 75,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 76,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 77,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 78,
+   "title": "العضويات",
+   "status": "paused"
+  },
+  {
+   "n": 79,
+   "title": "حسابات المتجر الاجتماعية",
+   "status": "active"
+  },
+  {
+   "n": 80,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 81,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 82,
+   "title": "أغلفة المنتجات",
+   "status": "active"
+  },
+  {
+   "n": 83,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 84,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 85,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 86,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 87,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 88,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 89,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 90,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 91,
+   "title": "بانر الصياغة المخصصة 25 دولارًا",
+   "status": "done"
+  },
+  {
+   "n": 92,
+   "title": "توحيد الأسعار",
+   "status": "done"
+  },
+  {
+   "n": 93,
+   "title": "أداة فحص العقود",
+   "status": "cancelled"
+  },
+  {
+   "n": 94,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 95,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 96,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 97,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 98,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 99,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 100,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 101,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 102,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 103,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 104,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 105,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 106,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 107,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 108,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 109,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  },
+  {
+   "n": 110,
+   "title": "مهمة قيد التسجيل",
+   "status": "unknown"
+  }
+ ],
+ "income": {
+  "payhip": {
+   "products": 172,
+   "sales": 0,
+   "revenue_usd": 0,
+   "visits": null,
+   "note": "تحديث يدوي من لوحة Payhip"
+  }
+ },
+ "traffic": {
+  "goatcounter": {
+   "site": "mashroo1",
+   "total": 298,
+   "url": "https://mashroo1.goatcounter.com"
+  }
+ },
+ "agents": [
+  {
+   "name": "وكيل المراجعة القانونية",
+   "task": 40,
+   "status": "active"
+  },
+  {
+   "name": "وكيل المراجعة اللغوية",
+   "task": 41,
+   "status": "active"
+  },
+  {
+   "name": "وكيل البحث عن النماذج",
+   "task": 42,
+   "status": "active"
+  },
+  {
+   "name": "المهمة اليومية (11:00 القاهرة)",
+   "task": null,
+   "status": "active"
+  },
+  {
+   "name": "تقرير 08:00 / 20:00",
+   "task": null,
+   "status": "active"
+  }
+ ],
+ "links": [
+  {
+   "t": "المتجر العربي",
+   "u": "https://contract-attorney-site.github.io/contract-templates-ar/"
+  },
+  {
+   "t": "المتجر الإنجليزي",
+   "u": "https://contract-attorney-site.github.io/contract-templates-en/"
+  },
+  {
+   "t": "الموقع الجديد",
+   "u": "https://contract-attorney-site.github.io/"
+  },
+  {
+   "t": "المدونة القانونية",
+   "u": "https://contract-attorney-site.github.io/blog/"
+  },
+  {
+   "t": "المكتبة القانونية",
+   "u": "https://contract-attorney-site.github.io/legal-library/"
+  },
+  {
+   "t": "الموقع الرسمي",
+   "u": "https://www.contract-attorney.net/ar"
+  },
+  {
+   "t": "X",
+   "u": "https://x.com/contractattorny"
+  },
+  {
+   "t": "LinkedIn",
+   "u": "https://www.linkedin.com/"
+  },
+  {
+   "t": "نافذلي",
+   "u": "https://nafezly.com/"
+  },
+  {
+   "t": "مستقل",
+   "u": "https://mostaql.com/u/abdelaziz2400"
+  },
+  {
+   "t": "Payhip",
+   "u": "https://payhip.com/"
+  },
+  {
+   "t": "GoatCounter",
+   "u": "https://mashroo1.goatcounter.com"
+  }
+ ]
+}
