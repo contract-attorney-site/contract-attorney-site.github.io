@@ -17,4 +17,3 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://contract-attorney-site.github.io/sitemap.xml
-Disallow: /operations-room/
